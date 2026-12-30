@@ -14,7 +14,7 @@ Works in Grok Bot, Grok Build and Cursor. Krevaya is a product of Gopherlume LLC
 
 ## What's inside
 
-- **Krevaya MCP server** (`https://api.krevaya.com/mcp`): up to 80 tools for drafting, designing, scheduling, analytics, replies and DMs across 30+ channels. Which ones you see depends on your plan and the permissions you grant.
+- **Krevaya MCP server** (`https://api.krevaya.com/mcp`): up to 80 tools for drafting, designing, scheduling, analytics, replies and DMs across the 35 channels you can connect today. Which ones you see depends on your plan and the permissions you grant.
 - **Seven skills:** `krevaya` (setup and rules), `viral-posts`, `plan-week`, `repurpose`, `review-queue`, `reply-inbox`, `weekly-report`.
 
 The plugin has no hooks, scripts or programs. It is these text files and the address of the server.
@@ -38,7 +38,15 @@ TikTok, Tumblr and YouTube posts always wait for your approval in Krevaya. If yo
 
 ## Data
 
-The plugin's only network address is `api.krevaya.com`. Your requests, drafts and any media you attach go to your Krevaya account there, and your brand memory, posts, analytics and inbox are read from it. The plugin itself stores nothing. See the [privacy policy](https://krevaya.com/privacy/) and [terms](https://krevaya.com/terms/).
+The plugin uses these addresses, all run by Krevaya:
+
+- `api.krevaya.com`: the MCP server and sign-in. Your requests and drafts go to your Krevaya account there, and your brand memory, posts, analytics and inbox are read from it.
+- `krevayacmndb7s62lmb6.blob.core.windows.net`: Krevaya's file storage on Microsoft Azure. When you ask your Bot to add a file it holds, `create_upload_link` returns a `curl` command that sends that one file here. The link expires in an hour and can't read, replace or delete anything.
+- `media.krevaya.com`: where your uploaded and finished media is served from, when your Bot opens a link to it.
+
+Sign-in happens on `app.krevaya.com` in your browser.
+
+The plugin itself stores nothing. See the [privacy policy](https://krevaya.com/privacy/) and [terms](https://krevaya.com/terms/).
 
 You can disconnect at any time in Krevaya under Settings > API keys & MCP.
 
