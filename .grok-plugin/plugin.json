@@ -1,0 +1,20 @@
+{
+  "name": "krevaya",
+  "version": "0.1.0",
+  "description": "Plan, write, design and schedule social posts with Krevaya. Drafts are written in your brand's voice and wait in your Krevaya review queue until you approve them. Also reads your analytics and drafts replies to comments and DMs.",
+  "author": {
+    "name": "Gopherlume LLC",
+    "email": "support@krevaya.com",
+    "url": "https://krevaya.com/about/"
+  },
+  "homepage": "https://krevaya.com/grok-bot/",
+  "repository": "https://github.com/krevaya/grok-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "krevaya",
+    "krevaya mcp",
+    "krevaya review queue"
+  ],
+  "mcpServers": "./mcp.json"
+}
