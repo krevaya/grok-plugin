@@ -1,7 +1,7 @@
 {
   "name": "krevaya",
   "displayName": "Krevaya",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Plan, write, design and schedule social posts with Krevaya. Drafts are written in your brand's voice and wait in your Krevaya review queue until you approve them. Also reads your analytics and drafts replies to comments and DMs.",
   "author": {
     "name": "Gopherlume LLC",

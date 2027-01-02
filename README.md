@@ -34,7 +34,7 @@ The plugin is free. The Krevaya account it connects to needs a paid plan. Some t
 
 Posts are saved as drafts. The skills tell your Bot to approve, schedule, reply or delete only when you say yes, or when the instructions you saved for a scheduled run name that step. Those are instructions to an AI model, not a lock, so keep Auto Review on in Grok Bot. To rule publishing out, leave only **Read** ticked when you sign in to Krevaya. Your Bot can then report on your posts but not write any.
 
-TikTok, Tumblr and YouTube posts always wait for your approval in Krevaya. If you have turned on automatic publishing for a brand, Krevaya can publish that brand's drafts on its own, so switch that brand to review first if you want to see each post.
+TikTok, Tumblr, YouTube and LinkedIn Page posts always wait for your approval in Krevaya: you get the link to the post in chat, and Krevaya tells you too. If you have turned on automatic publishing for a brand, Krevaya can publish that brand's drafts on its own, so switch that brand to review first if you want to see each post.
 
 ## Data
 

@@ -14,5 +14,5 @@ description: Turn one piece of content (a blog post, article, YouTube video, pod
    - **Instagram carousel:** slide 1 hook, one fact per slide, last slide a summary worth saving. Build it with `design_post` or `compose_design`.
    - **Reel / TikTok / Shorts:** a 15 to 30 second script with on-screen text, or `write_video_script`.
    Each version opens differently. Don't post the same sentence everywhere.
-5. Save each as a draft with `create_post` and no `schedule_at`. Suggest times from `get_best_times`, spread across the coming days so the same idea doesn't hit every platform in one hour.
+5. Save each as a draft with `create_post` and no `schedule_at` or `post_now`. Suggest times from `get_best_times`, spread across the coming days so the same idea doesn't hit every platform in one hour.
 6. Report each draft with its platform and suggested time, and say they're in the review queue.

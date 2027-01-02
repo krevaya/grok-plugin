@@ -12,5 +12,5 @@ description: Plan and draft a week (or month) of social posts across the brand's
 5. Lay out the week before writing: day, platform, angle, format. Mix angles (story, tip, take, behind the scenes, joke). At most 1 in 4 posts mentions the product. Pick a suggested time for each from `get_best_times`.
 6. Draft:
    - On Plus, `draft_week` can do this in one call for the **active brand**. It is async: poll `job_status`, then review what it made against the slop check (`../viral-posts/references/slop-check.md`) and fix weak posts with `update_post`.
-   - Otherwise, and for any other brand, call `create_post` for each slot with its `brand_id` and **no** `schedule_at`, so it lands as a draft. Add designs with `design_post` where the format needs an image.
+   - Otherwise, and for any other brand, call `create_post` for each slot with its `brand_id` and **no** `schedule_at` or `post_now`, so it lands as a draft. Add designs with `design_post` where the format needs an image.
 7. Report a short table: day, suggested time, platform, first line, format. Say the drafts are in the review queue and none of them is scheduled. Offer to schedule the ones they like at the suggested times; after a yes, call `schedule_post` for exactly those.

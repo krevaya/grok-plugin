@@ -36,7 +36,7 @@ The product shows up in at most 1 post in 4, and then only at the end, as the re
 
 ## 4. Save as drafts
 
-Create each post with `create_post` as a draft for the right brand and platform, with no `schedule_at` (a post created with a time is scheduled to publish without review). Keep the time from `get_best_times` for your report. For image posts use `design_post` or `compose_design` with the brand's template; for video ideas give a shot list and on-screen text, or use `write_video_script`. Never approve or schedule without the user's yes.
+Create each post with `create_post` as a draft for the right brand and platform, with no `schedule_at` or `post_now` (a post created with either is published without review). Keep the time from `get_best_times` for your report. For image posts use `design_post` or `compose_design` with the brand's template; for video ideas give a shot list and on-screen text, or use `write_video_script`. Never approve or schedule without the user's yes.
 
 ## 5. Report
 
